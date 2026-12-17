@@ -1,0 +1,5 @@
+
+#隐藏右上角的部署按钮
+
+[client]
+toolbarMode = 'viewer'
